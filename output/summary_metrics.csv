@@ -1,0 +1,8 @@
+metric,value,notes
+pendulum_max_cip,1.150479207542345,"theta=1.571, theta_dot=8.000"
+cartpole_slice_max_cip,0.23985089854649466,"theta=-2.443, theta_dot=0.000"
+pendulum_controller_upright_fraction,0.4142857142857143,share of steps within 0.6 rad of upright
+pendulum_controller_closest_upright_error,0.1369373159240519,minimum absolute wrapped angle to upright
+pendulum_controller_open_mode_fraction,0.21428571428571427,share of steps using open-loop exploration instead of CIP regulation
+pendulum_mean_best_cip,0.703257880614323,state-atlas average
+cartpole_slice_mean_best_cip,0.0660235236523828,state-slice average
